@@ -1,0 +1,22 @@
+server:
+  port: 8083
+spring:
+  application:
+    name: payment-service
+  datasource:
+    url: jdbc:mysql://localhost:3306/productdb
+    username: root
+    password: root123
+  sql:
+    init:
+      mode: always
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+ 
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health, info
